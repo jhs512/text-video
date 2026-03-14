@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where pnpm:*)",
+      "Bash(where npx:*)",
+      "Read(//c/Users/user/AppData/Roaming/npm/**)",
+      "Bash(where node:*)",
+      "Bash(ls \"C:/Users/user/Custom/text-video/front/node_modules/.bin/next\"*)",
+      "Bash(find C:/Users/user/Custom/text-video/front/node_modules/.pnpm -path */next/dist/bin/next)",
+      "Bash(npx pnpm:*)",
+      "Bash(npx vitest:*)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npm install:*)",
+      "Bash(docker build:*)",
+      "Bash(where docker:*)",
+      "Read(//c/Program Files/Docker/Docker/resources/bin/**)",
+      "Read(//c/ProgramData/DockerDesktop//**)",
+      "Bash(\"/c/Program Files/Docker/Docker/resources/bin/docker.exe\" build -t flask-hello .)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/Docker/Docker/resources/bin\")",
+      "Bash(docker run:*)",
+      "Bash(curl -s http://localhost:5000)",
+      "Bash(node node_modules/prettier/bin/prettier.cjs --write . --ignore-path .prettierignore)",
+      "Bash(node node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(node node_modules/eslint/bin/eslint.js)",
+      "Bash(node node_modules/vitest/vitest.mjs run)",
+      "Bash(C:/Users/user/AppData/Roaming/npm/pnpm.cmd add:*)"
+    ]
+  }
+}
